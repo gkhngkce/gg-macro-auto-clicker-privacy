@@ -1,8 +1,8 @@
-# Privacy Policy – GG Macro & Auto Clicker
+# Privacy Policy – GG Auto Clicker & Macro
 
 Last updated: December 20, 2026 · Publisher: BLazes · [Türkçe](#gizlilik-politikası)
 
-**GG Macro & Auto Clicker does not collect, send or share any personal information.** It has no account, no ads and no analytics, and it does not connect to the internet.
+**GG Auto Clicker & Macro does not collect, send or share any personal information.** It has no account, no ads and no analytics, and it does not connect to the internet.
 
 ## What the app accesses
 
@@ -37,7 +37,7 @@ Questions: [gokhangokce8207@gmail.com](mailto:gokhangokce8207@gmail.com)
 
 Son güncelleme: 20 Aralık 2026 · Yayıncı: BLazes
 
-**GG Macro & Auto Clicker hiçbir kişisel bilgiyi toplamaz, göndermez veya paylaşmaz.** Hesap, reklam ve kullanım takibi yoktur. Uygulama internete bağlanmaz.
+**GG Auto Clicker & Macro hiçbir kişisel bilgiyi toplamaz, göndermez veya paylaşmaz.** Hesap, reklam ve kullanım takibi yoktur. Uygulama internete bağlanmaz.
 
 ## Uygulamanın eriştikleri
 
