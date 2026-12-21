@@ -1,6 +1,6 @@
 # Privacy Policy – GG Auto Clicker & Macro
 
-Last updated: December 20, 2026 · Publisher: BLazes · [Türkçe](#gizlilik-politikası)
+Last updated: December 21, 2026 · Publisher: BLazes · [Türkçe](#gizlilik-politikası)
 
 **GG Auto Clicker & Macro does not collect, send or share any personal information.** It has no account, no ads and no analytics, and it does not connect to the internet.
 
@@ -15,7 +15,9 @@ The app does not capture your screen, and it does not know or save which program
 
 When you save a macro, the app writes the recorded positions, button actions and waiting times to a file on your computer, in your Windows user folder. If you choose another place in the save window, a second copy is written there. The files are not encrypted; anyone who can open your Windows account can read them.
 
-The app uses these files only to show, edit and play your macros. It does not send them anywhere.
+Each macro file also notes the language it was saved in, so its steps are listed in that language. If you pick a language in the **Language** menu, that choice is kept in a small file in the same folder.
+
+The app uses these files only to show, edit and play your macros and to open in your language. It does not send them anywhere.
 
 ## Deleting your data
 
@@ -35,7 +37,7 @@ Questions: [gokhangokce8207@gmail.com](mailto:gokhangokce8207@gmail.com)
 
 # Gizlilik Politikası
 
-Son güncelleme: 20 Aralık 2026 · Yayıncı: BLazes
+Son güncelleme: 21 Aralık 2026 · Yayıncı: BLazes
 
 **GG Auto Clicker & Macro hiçbir kişisel bilgiyi toplamaz, göndermez veya paylaşmaz.** Hesap, reklam ve kullanım takibi yoktur. Uygulama internete bağlanmaz.
 
@@ -50,11 +52,13 @@ Uygulama ekran görüntüsü almaz. Hangi programlara tıkladığınızı bilmez
 
 Bir makroyu kaydettiğinizde konumlar, düğme işlemleri ve bekleme süreleri bilgisayarınızda, Windows kullanıcı klasörünüzdeki bir dosyaya yazılır. Kaydetme penceresinde başka bir yer seçerseniz oraya da bir kopya yazılır. Dosyalar şifrelenmez; Windows hesabınızı açabilen herkes bunları okuyabilir.
 
-Uygulama bu dosyaları yalnızca makrolarınızı göstermek, düzenlemek ve oynatmak için kullanır. Hiçbir yere göndermez.
+Her makro dosyası kaydedildiği dili de not eder; adımları o dilde listelenir. **Dil** menüsünden bir dil seçerseniz bu seçim aynı klasördeki küçük bir dosyada saklanır.
+
+Uygulama bu dosyaları yalnızca makrolarınızı göstermek, düzenlemek, oynatmak ve sizin dilinizde açılmak için kullanır. Hiçbir yere göndermez.
 
 ## Verilerinizi silme
 
-Makroları uygulamadaki **Delete** düğmesiyle silebilirsiniz. Başka bir yere kaydettiğiniz kopyaları kendiniz silmelisiniz.
+Makroları uygulamadaki **Sil** düğmesiyle silebilirsiniz. Başka bir yere kaydettiğiniz kopyaları kendiniz silmelisiniz.
 
 ## Microsoft
 
