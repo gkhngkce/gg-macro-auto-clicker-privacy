@@ -2,7 +2,7 @@
 
 Last updated: December 24, 2026 · Publisher: BLazes · [Türkçe](#gizlilik-politikası)
 
-**GG Auto Clicker & Macro does not collect, send or share any personal information.** It has no account and no analytics, and the app itself does not connect to the internet.
+**GG Auto Clicker & Macro does not collect or share any personal information.** It has no account and no analytics. The app itself uses the internet for one thing only: sending a feature request that you write and send yourself.
 
 ## What the app accesses
 
@@ -22,6 +22,10 @@ The app uses these files only to show, edit and play your macros and to open the
 ## Deleting your data
 
 Delete a macro with the **Delete** button in the app. Copies you saved somewhere else must be deleted by you.
+
+## Request a feature
+
+Under **About > Request a feature** you can write to the publisher. Only when you press **Send**, three things are sent: what you wrote, the name and version of the app, and its language. No name, e-mail address, file or information about your computer is added. The text goes to a Google Form owned by the publisher, so Google processes it under the [Google Privacy Policy](https://policies.google.com/privacy); as with any internet connection, Google sees your IP address. It is used only to improve the programs. Please do not write personal information in it. To have a request deleted, write to the address below. The app keeps only the number of requests sent that day, on your computer.
 
 ## Buying a coffee and rating the app
 
@@ -43,7 +47,7 @@ Questions: [gokhangokce8207@gmail.com](mailto:gokhangokce8207@gmail.com)
 
 Son güncelleme: 24 Aralık 2026 · Yayıncı: BLazes
 
-**GG Auto Clicker & Macro hiçbir kişisel bilgiyi toplamaz, göndermez veya paylaşmaz.** Hesap ve kullanım takibi yoktur. Uygulamanın kendisi internete bağlanmaz.
+**GG Auto Clicker & Macro hiçbir kişisel bilgiyi toplamaz veya paylaşmaz.** Hesap ve kullanım takibi yoktur. Uygulamanın kendisi interneti yalnız bir iş için kullanır: sizin yazıp gönderdiğiniz özellik isteğini iletmek.
 
 ## Uygulamanın eriştikleri
 
@@ -63,6 +67,10 @@ Uygulama bu dosyaları yalnızca makrolarınızı göstermek, düzenlemek, oynat
 ## Verilerinizi silme
 
 Makroları uygulamadaki **Sil** düğmesiyle silebilirsiniz. Başka bir yere kaydettiğiniz kopyaları kendiniz silmelisiniz.
+
+## Özellik isteme
+
+**Hakkında > Özellik iste** bölümünden yayıncıya yazabilirsiniz. Yalnız **Gönder**'e bastığınızda üç bilgi gider: yazdığınız metin, uygulamanın adı ve sürümü, dili. Ad, e-posta adresi, dosya veya bilgisayar bilgisi eklenmez. Metin, yayıncıya ait bir Google Formuna gider; Google onu [Google Gizlilik Politikası](https://policies.google.com/privacy) kapsamında işler ve her internet bağlantısında olduğu gibi IP adresinizi görür. Yalnız programları geliştirmek için kullanılır. Lütfen metne kişisel bilgi yazmayın. İsteğinizin silinmesi için aşağıdaki adrese yazabilirsiniz. Uygulama bilgisayarınızda yalnız o gün gönderilen istek sayısını tutar.
 
 ## Kahve ısmarlama ve değerlendirme
 
