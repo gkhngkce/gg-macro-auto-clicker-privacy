@@ -7,7 +7,7 @@ Last updated: December 24, 2026 · Publisher: BLazes · [Türkçe](#gizlilik-pol
 ## What the app accesses
 
 - **Mouse position and buttons.** The app reads the mouse position when you press the shortcut for it (F3 unless you change it), while the auto clicker is running without a locked position, and, if you switch on **Stop the macro when the mouse is moved**, while a macro is playing. While you record a macro, it also reads mouse movements, button presses and the time between them, in every program on your screen. Outside a recording, this input is not saved. The **Test Screen** counts the clicks you make inside its own window and keeps nothing.
-- **Shortcut keys.** The app asks Windows to notify it when you press its own shortcut keys (F3, F4, F6, F7 and F8, plus F10 and F11 in the macro window, or the keys you choose in **Settings**). It does not read or record anything else you type.
+- **Shortcut keys.** The app asks Windows to notify it when you press its own shortcut keys (F3, F4 and F7, plus F6 in the macro window, or the keys you choose in **Settings**). It does not read or record anything else you type.
 
 The app does not capture your screen, and it does not know or save which programs you click in.
 
@@ -56,7 +56,7 @@ Son güncelleme: 24 Aralık 2026 · Yayıncı: BLazes
 ## Uygulamanın eriştikleri
 
 - **Fare konumu ve düğmeleri.** Uygulama, konum alma kısayoluna bastığınızda (değiştirmediyseniz F3), otomatik tıklama konum kilidi olmadan çalışırken ve **Fare oynatılınca makroyu durdur** seçeneğini açtıysanız makro oynarken farenin konumunu okur. Makro kaydederken, ekrandaki tüm programlarda fare hareketlerini, düğme basışlarını ve aralarındaki süreyi de okur. Kayıt dışında bu bilgiler saklanmaz. **Deneme Ekranı** yalnız kendi penceresinin içindeki tıklamaları sayar ve hiçbir şey saklamaz.
-- **Kısayol tuşları.** Uygulama, yalnızca kendi kısayollarına (F3, F4, F6, F7 ve F8; makro penceresinde ayrıca F10 ve F11; ya da **Ayarlar**'da seçtiğiniz tuşlar) basıldığında Windows'tan haber alır. Yazdığınız başka hiçbir şeyi okumaz veya kaydetmez.
+- **Kısayol tuşları.** Uygulama, yalnızca kendi kısayollarına (F3, F4 ve F7; makro penceresinde ayrıca F6; ya da **Ayarlar**'da seçtiğiniz tuşlar) basıldığında Windows'tan haber alır. Yazdığınız başka hiçbir şeyi okumaz veya kaydetmez.
 
 Uygulama ekran görüntüsü almaz. Hangi programlara tıkladığınızı bilmez ve saklamaz.
 
