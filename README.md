@@ -23,6 +23,10 @@ The app uses these files only to show, edit and play your macros and to open the
 
 Delete a macro with the **Delete** button in the app. Copies you saved somewhere else must be deleted by you.
 
+## Updates
+
+The Microsoft Store version asks the Microsoft Store, when it starts, whether a newer version exists, and shows a small **New update** entry if so. The Store does the asking and, if you choose, the installing, under Microsoft's terms. The publisher runs no server for this and receives nothing from it.
+
 ## Request a feature
 
 Under **About > Request a feature** you can write to the publisher. Only when you press **Send**, three things are sent: what you wrote, the name and version of the app, and its language. No name, e-mail address, file or information about your computer is added. The text goes to a Google Form owned by the publisher, so Google processes it under the [Google Privacy Policy](https://policies.google.com/privacy); as with any internet connection, Google sees your IP address. It is used only to improve the programs. Please do not write personal information in it. To have a request deleted, write to the address below. The app keeps only the number of requests sent that day, on your computer.
@@ -67,6 +71,10 @@ Uygulama bu dosyaları yalnızca makrolarınızı göstermek, düzenlemek, oynat
 ## Verilerinizi silme
 
 Makroları uygulamadaki **Sil** düğmesiyle silebilirsiniz. Başka bir yere kaydettiğiniz kopyaları kendiniz silmelisiniz.
+
+## Güncellemeler
+
+Microsoft Store sürümü açılışta Microsoft Store'a yeni bir sürüm olup olmadığını sorar; varsa menüde küçük bir **Yeni güncelleme** yazısı gösterir. Sorma işini ve isterseniz kurmayı Microsoft'un koşullarıyla Mağaza yapar. Yayıncının bunun için bir sunucusu yoktur ve bundan hiçbir bilgi almaz.
 
 ## Özellik isteme
 
