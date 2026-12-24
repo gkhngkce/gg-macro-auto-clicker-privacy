@@ -1,13 +1,13 @@
 # Privacy Policy – GG Auto Clicker & Macro
 
-Last updated: December 21, 2026 · Publisher: BLazes · [Türkçe](#gizlilik-politikası)
+Last updated: December 24, 2026 · Publisher: BLazes · [Türkçe](#gizlilik-politikası)
 
-**GG Auto Clicker & Macro does not collect, send or share any personal information.** It has no account, no ads and no analytics, and it does not connect to the internet.
+**GG Auto Clicker & Macro does not collect, send or share any personal information.** It has no account and no analytics, and the app itself does not connect to the internet.
 
 ## What the app accesses
 
-- **Mouse position and buttons.** The app reads the mouse position when you press F3 or F9 and while the auto clicker is running without a locked position. While you record a macro, it also reads mouse movements, button presses and the time between them, in every program on your screen. Outside a recording, this input is not saved.
-- **Shortcut keys.** The app asks Windows to notify it when you press its own shortcut keys (F3, F4, F6, F7 and F8, plus F9, F10 and F11 in the macro window). It does not read or record anything else you type.
+- **Mouse position and buttons.** The app reads the mouse position when you press the shortcut for it (F3 unless you change it), while the auto clicker is running without a locked position, and, if you switch on **Stop the macro when the mouse is moved**, while a macro is playing. While you record a macro, it also reads mouse movements, button presses and the time between them, in every program on your screen. Outside a recording, this input is not saved. The **Test Screen** counts the clicks you make inside its own window and keeps nothing.
+- **Shortcut keys.** The app asks Windows to notify it when you press its own shortcut keys (F3, F4, F6, F7 and F8, plus F10 and F11 in the macro window, or the keys you choose in **Settings**). It does not read or record anything else you type.
 
 The app does not capture your screen, and it does not know or save which programs you click in.
 
@@ -15,13 +15,17 @@ The app does not capture your screen, and it does not know or save which program
 
 When you save a macro, the app writes the recorded positions, button actions and waiting times to a file on your computer, in your Windows user folder. If you choose another place in the save window, a second copy is written there. The files are not encrypted; anyone who can open your Windows account can read them.
 
-Each macro file also notes the language it was saved in, so its steps are listed in that language. If you pick a language in the **Language** menu, that choice is kept in a small file in the same folder.
+Each macro file also notes the language it was saved in, so its steps are listed in that language. If you pick a language in the **Language** menu, that choice is kept in a small file in the same folder. The same folder keeps your shortcut keys and, while **Remember my settings** is on, what you last had in the windows: click settings, the locked position, random ranges, the chosen macro and the options. Switch it off to start with the original settings.
 
-The app uses these files only to show, edit and play your macros and to open in your language. It does not send them anywhere.
+The app uses these files only to show, edit and play your macros and to open the way you left it. It does not send them anywhere.
 
 ## Deleting your data
 
 Delete a macro with the **Delete** button in the app. Copies you saved somewhere else must be deleted by you.
+
+## Buying a coffee and rating the app
+
+**Buy me a coffee** is an optional one-time purchase that unlocks nothing. When you choose it, or **Rate in the Store**, the Microsoft Store takes over: the sign-in, the payment and the review happen there, under Microsoft's terms. The app never sees your payment or account details. It only learns whether the purchase was completed, to thank you.
 
 ## Microsoft
 
@@ -37,14 +41,14 @@ Questions: [gokhangokce8207@gmail.com](mailto:gokhangokce8207@gmail.com)
 
 # Gizlilik Politikası
 
-Son güncelleme: 21 Aralık 2026 · Yayıncı: BLazes
+Son güncelleme: 24 Aralık 2026 · Yayıncı: BLazes
 
-**GG Auto Clicker & Macro hiçbir kişisel bilgiyi toplamaz, göndermez veya paylaşmaz.** Hesap, reklam ve kullanım takibi yoktur. Uygulama internete bağlanmaz.
+**GG Auto Clicker & Macro hiçbir kişisel bilgiyi toplamaz, göndermez veya paylaşmaz.** Hesap ve kullanım takibi yoktur. Uygulamanın kendisi internete bağlanmaz.
 
 ## Uygulamanın eriştikleri
 
-- **Fare konumu ve düğmeleri.** Uygulama, F3 veya F9'a bastığınızda ve otomatik tıklama konum kilidi olmadan çalışırken farenin konumunu okur. Makro kaydederken, ekrandaki tüm programlarda fare hareketlerini, düğme basışlarını ve aralarındaki süreyi de okur. Kayıt dışında bu bilgiler saklanmaz.
-- **Kısayol tuşları.** Uygulama, yalnızca kendi kısayollarına (F3, F4, F6, F7 ve F8; makro penceresinde ayrıca F9, F10 ve F11) basıldığında Windows'tan haber alır. Yazdığınız başka hiçbir şeyi okumaz veya kaydetmez.
+- **Fare konumu ve düğmeleri.** Uygulama, konum alma kısayoluna bastığınızda (değiştirmediyseniz F3), otomatik tıklama konum kilidi olmadan çalışırken ve **Fare oynatılınca makroyu durdur** seçeneğini açtıysanız makro oynarken farenin konumunu okur. Makro kaydederken, ekrandaki tüm programlarda fare hareketlerini, düğme basışlarını ve aralarındaki süreyi de okur. Kayıt dışında bu bilgiler saklanmaz. **Deneme Ekranı** yalnız kendi penceresinin içindeki tıklamaları sayar ve hiçbir şey saklamaz.
+- **Kısayol tuşları.** Uygulama, yalnızca kendi kısayollarına (F3, F4, F6, F7 ve F8; makro penceresinde ayrıca F10 ve F11; ya da **Ayarlar**'da seçtiğiniz tuşlar) basıldığında Windows'tan haber alır. Yazdığınız başka hiçbir şeyi okumaz veya kaydetmez.
 
 Uygulama ekran görüntüsü almaz. Hangi programlara tıkladığınızı bilmez ve saklamaz.
 
@@ -52,13 +56,17 @@ Uygulama ekran görüntüsü almaz. Hangi programlara tıkladığınızı bilmez
 
 Bir makroyu kaydettiğinizde konumlar, düğme işlemleri ve bekleme süreleri bilgisayarınızda, Windows kullanıcı klasörünüzdeki bir dosyaya yazılır. Kaydetme penceresinde başka bir yer seçerseniz oraya da bir kopya yazılır. Dosyalar şifrelenmez; Windows hesabınızı açabilen herkes bunları okuyabilir.
 
-Her makro dosyası kaydedildiği dili de not eder; adımları o dilde listelenir. **Dil** menüsünden bir dil seçerseniz bu seçim aynı klasördeki küçük bir dosyada saklanır.
+Her makro dosyası kaydedildiği dili de not eder; adımları o dilde listelenir. **Dil** menüsünden bir dil seçerseniz bu seçim aynı klasördeki küçük bir dosyada saklanır. Aynı klasörde kısayol tuşlarınız ve **Ayarlarımı hatırla** açıkken pencerelerde en son bıraktıklarınız tutulur: tıklama ayarları, kilitli konum, rastgele aralıklar, seçili makro ve seçenekler. Kapatırsanız uygulama ilk ayarlarla açılır.
 
-Uygulama bu dosyaları yalnızca makrolarınızı göstermek, düzenlemek, oynatmak ve sizin dilinizde açılmak için kullanır. Hiçbir yere göndermez.
+Uygulama bu dosyaları yalnızca makrolarınızı göstermek, düzenlemek, oynatmak ve bıraktığınız gibi açılmak için kullanır. Hiçbir yere göndermez.
 
 ## Verilerinizi silme
 
 Makroları uygulamadaki **Sil** düğmesiyle silebilirsiniz. Başka bir yere kaydettiğiniz kopyaları kendiniz silmelisiniz.
+
+## Kahve ısmarlama ve değerlendirme
+
+**Bana bir kahve ısmarla**, isteğe bağlı, tek seferlik bir satın almadır ve hiçbir özelliğin kilidini açmaz. Bunu veya **Mağazada değerlendir** düğmesini seçtiğinizde işi Microsoft Store devralır: giriş, ödeme ve yorum orada, Microsoft'un koşullarıyla yapılır. Uygulama ödeme veya hesap bilgilerinizi görmez; yalnız satın almanın tamamlanıp tamamlanmadığını öğrenir ve size teşekkür eder.
 
 ## Microsoft
 
