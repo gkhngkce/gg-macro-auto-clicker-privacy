@@ -1,6 +1,6 @@
 # Privacy Policy – GG Auto Clicker & Macro
 
-Last updated: December 24, 2026 · Publisher: BLazes · [Türkçe](#gizlilik-politikası)
+Last updated: December 26, 2026 · Publisher: BLazes · [Türkçe](#gizlilik-politikası)
 
 **GG Auto Clicker & Macro does not collect or share any personal information.** It has no account and no analytics. The app itself uses the internet for one thing only: sending a feature request that you write and send yourself.
 
@@ -16,6 +16,8 @@ The app does not capture your screen, and it does not know or save which program
 When you save a macro, the app writes the recorded positions, button actions and waiting times to a file on your computer, in your Windows user folder. If you choose another place in the save window, a second copy is written there. The files are not encrypted; anyone who can open your Windows account can read them.
 
 Each macro file also notes the language it was saved in, so its steps are listed in that language. If you pick a language in the **Language** menu, that choice is kept in a small file in the same folder. The same folder keeps your shortcut keys and, while **Remember my settings** is on, what you last had in the windows: click settings, the locked position, random ranges, the chosen macro and the options. Switch it off to start with the original settings.
+
+The app also keeps a **log of the current day** there, which you see under **File > Log**: what was started, stopped, saved or changed, the names of macro files, mouse positions you took, and error messages. It is replaced on the next day and is not sent anywhere. If you bought the coffee, a small note of that is kept there too.
 
 The app uses these files only to show, edit and play your macros and to open the way you left it. It does not send them anywhere.
 
@@ -33,7 +35,7 @@ Under **About > Request a feature** you can write to the publisher. Only when yo
 
 ## Buying a coffee and rating the app
 
-**Buy me a coffee** is an optional one-time purchase that unlocks nothing. When you choose it, or **Rate in the Store**, the Microsoft Store takes over: the sign-in, the payment and the review happen there, under Microsoft's terms. The app never sees your payment or account details. It only learns whether the purchase was completed, to thank you.
+**Buy me a coffee** is an optional one-time purchase that unlocks nothing. When you choose it, or **Rate in the Store**, the Microsoft Store takes over: the sign-in, the payment and the review happen there, under Microsoft's terms. The app never sees your payment or account details. It only learns whether the purchase was completed, to thank you. When it starts, the Microsoft Store version also asks the Store whether you have already bought the coffee, to show a small cup in the window title.
 
 ## Microsoft
 
@@ -49,7 +51,7 @@ Questions: [gokhangokce8207@gmail.com](mailto:gokhangokce8207@gmail.com)
 
 # Gizlilik Politikası
 
-Son güncelleme: 24 Aralık 2026 · Yayıncı: BLazes
+Son güncelleme: 26 Aralık 2026 · Yayıncı: BLazes
 
 **GG Auto Clicker & Macro hiçbir kişisel bilgiyi toplamaz veya paylaşmaz.** Hesap ve kullanım takibi yoktur. Uygulamanın kendisi interneti yalnız bir iş için kullanır: sizin yazıp gönderdiğiniz özellik isteğini iletmek.
 
@@ -65,6 +67,8 @@ Uygulama ekran görüntüsü almaz. Hangi programlara tıkladığınızı bilmez
 Bir makroyu kaydettiğinizde konumlar, düğme işlemleri ve bekleme süreleri bilgisayarınızda, Windows kullanıcı klasörünüzdeki bir dosyaya yazılır. Kaydetme penceresinde başka bir yer seçerseniz oraya da bir kopya yazılır. Dosyalar şifrelenmez; Windows hesabınızı açabilen herkes bunları okuyabilir.
 
 Her makro dosyası kaydedildiği dili de not eder; adımları o dilde listelenir. **Dil** menüsünden bir dil seçerseniz bu seçim aynı klasördeki küçük bir dosyada saklanır. Aynı klasörde kısayol tuşlarınız ve **Ayarlarımı hatırla** açıkken pencerelerde en son bıraktıklarınız tutulur: tıklama ayarları, kilitli konum, rastgele aralıklar, seçili makro ve seçenekler. Kapatırsanız uygulama ilk ayarlarla açılır.
+
+Uygulama aynı yerde **o günün günlüğünü** de tutar; **Dosya > Günlük** altında görürsünüz: neyin başlatıldığı, durdurulduğu, kaydedildiği veya değiştirildiği, makro dosyalarının adları, aldığınız fare konumları ve hata iletileri. Ertesi gün yerine yenisi açılır ve hiçbir yere gönderilmez. Kahve aldıysanız bunu belirten küçük bir not da orada tutulur.
 
 Uygulama bu dosyaları yalnızca makrolarınızı göstermek, düzenlemek, oynatmak ve bıraktığınız gibi açılmak için kullanır. Hiçbir yere göndermez.
 
@@ -82,7 +86,7 @@ Microsoft Store sürümü açılışta Microsoft Store'a yeni bir sürüm olup o
 
 ## Kahve ısmarlama ve değerlendirme
 
-**Bana bir kahve ısmarla**, isteğe bağlı, tek seferlik bir satın almadır ve hiçbir özelliğin kilidini açmaz. Bunu veya **Mağazada değerlendir** düğmesini seçtiğinizde işi Microsoft Store devralır: giriş, ödeme ve yorum orada, Microsoft'un koşullarıyla yapılır. Uygulama ödeme veya hesap bilgilerinizi görmez; yalnız satın almanın tamamlanıp tamamlanmadığını öğrenir ve size teşekkür eder.
+**Bana bir kahve ısmarla**, isteğe bağlı, tek seferlik bir satın almadır ve hiçbir özelliğin kilidini açmaz. Bunu veya **Mağazada değerlendir** düğmesini seçtiğinizde işi Microsoft Store devralır: giriş, ödeme ve yorum orada, Microsoft'un koşullarıyla yapılır. Uygulama ödeme veya hesap bilgilerinizi görmez; yalnız satın almanın tamamlanıp tamamlanmadığını öğrenir ve size teşekkür eder. Microsoft Store sürümü açılışta, başlıkta küçük bir fincan göstermek için kahveyi daha önce alıp almadığınızı da Mağaza'ya sorar.
 
 ## Microsoft
 
